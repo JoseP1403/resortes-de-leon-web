@@ -60,7 +60,7 @@
     157486.71,
     240691.75,
     291323.56,
-    23740.74
+    84595.49
   ],
   "units": [
     8,
@@ -81,7 +81,7 @@
     15008,
     20174,
     14346,
-    2267
+    5072
   ],
   "recesa": [
     0.0,
@@ -102,7 +102,7 @@
     20893.14,
     5829.4,
     2200.5,
-    7438.0
+    7629.36
   ],
   "redelsa": [
     257.2,
@@ -123,20 +123,20 @@
     136593.57,
     234862.35,
     289123.06,
-    16302.74
+    76966.13
   ],
-  "recesaTotal": 256336.08,
-  "redelsaTotal": 2157408.1,
-  "recesaUnits": 226393,
-  "redelsaUnits": 201062,
-  "grandTotal": 2413744.18,
-  "grandUnits": 427455,
+  "recesaTotal": 256527.44,
+  "redelsaTotal": 2218071.49,
+  "recesaUnits": 226445,
+  "redelsaUnits": 203815,
+  "grandTotal": 2474598.93,
+  "grandUnits": 430260,
   "topCategory": "ROLDANA Y TORNILLERIA",
-  "topCategoryUnits": 400005,
+  "topCategoryUnits": 402079,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
-      "val": 885853.78
+      "val": 921989.04
     },
     {
       "name": "BARRA LISA F1554/GR55 25MM X 3.55 MTS",
@@ -144,23 +144,23 @@
     },
     {
       "name": "TUERCA HEX. A325 5/8",
-      "val": 41431.0
+      "val": 41641.0
     },
     {
       "name": "TORNILLO A325 5/8 X 2\"",
       "val": 41102.0
     },
     {
+      "name": "PLATINA SEGUN MUESTRA",
+      "val": 40931.9
+    },
+    {
       "name": "TUERCA HEX. A325 1\"",
-      "val": 39937.69
+      "val": 40600.09
     },
     {
       "name": "TUERCA HEX. A325 3/4",
-      "val": 38611.9
-    },
-    {
-      "name": "TOYOTA HILUX MOD TRA 3a 20X28 REFUERZO",
-      "val": 36716.96
+      "val": 40061.82
     }
   ],
   "details": [
@@ -382,15 +382,15 @@
     },
     {
       "month": "Noviembre 2026",
-      "total": 23740.74,
-      "recesa": 7438.0,
-      "redelsa": 16302.74,
-      "units": 2267,
-      "daily": 791.36,
+      "total": 84595.49,
+      "recesa": 7629.36,
+      "redelsa": 76966.13,
+      "units": 5072,
+      "daily": 2819.85,
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 8147.24,
-      "topUnitsProduct": "ROLDANA F436 3/4",
-      "topUnitsQty": 490
+      "topValueTotal": 44282.5,
+      "topUnitsProduct": "PERNO S/MUESTRA",
+      "topUnitsQty": 802
     }
   ],
   "bestMonth": "Octubre 2026",
