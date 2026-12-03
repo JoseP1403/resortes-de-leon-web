@@ -18,7 +18,8 @@
     "Ago",
     "Sep",
     "Oct",
-    "Nov"
+    "Nov",
+    "Dic"
   ],
   "fullLabels": [
     "Mayo 2025",
@@ -39,7 +40,8 @@
     "Agosto 2026",
     "Septiembre 2026",
     "Octubre 2026",
-    "Noviembre 2026"
+    "Noviembre 2026",
+    "Diciembre 2026"
   ],
   "totals": [
     257.2,
@@ -60,7 +62,8 @@
     157486.71,
     240691.75,
     291323.56,
-    210171.31
+    233141.47,
+    16047.78
   ],
   "units": [
     8,
@@ -81,7 +84,8 @@
     15008,
     20174,
     14346,
-    10964
+    12476,
+    371
   ],
   "recesa": [
     0.0,
@@ -102,7 +106,8 @@
     20893.14,
     5829.4,
     2200.5,
-    18674.56
+    18674.56,
+    0.0
   ],
   "redelsa": [
     257.2,
@@ -123,36 +128,37 @@
     136593.57,
     234862.35,
     289123.06,
-    191496.75
+    214466.91,
+    16047.78
   ],
   "recesaTotal": 267572.64,
-  "redelsaTotal": 2332602.11,
+  "redelsaTotal": 2371620.05,
   "recesaUnits": 226589,
-  "redelsaUnits": 209563,
-  "grandTotal": 2600174.75,
-  "grandUnits": 436152,
+  "redelsaUnits": 211446,
+  "grandTotal": 2639192.69,
+  "grandUnits": 438035,
   "topCategory": "ROLDANA Y TORNILLERIA",
-  "topCategoryUnits": 406061,
+  "topCategoryUnits": 407563,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
-      "val": 980741.06
+      "val": 1007422.48
     },
     {
       "name": "PLATINA SEGUN MUESTRA",
-      "val": 74882.78
+      "val": 75459.78
     },
     {
       "name": "BARRA LISA F1554/GR55 25MM X 3.55 MTS",
       "val": 45865.17
     },
     {
-      "name": "TUERCA HEX. A325 5/8",
-      "val": 42577.45
+      "name": "TUERCA HEX. A325 1\"",
+      "val": 43010.49
     },
     {
-      "name": "TUERCA HEX. A325 1\"",
-      "val": 42127.29
+      "name": "TUERCA HEX. A325 5/8",
+      "val": 42890.45
     },
     {
       "name": "TUERCA HEX. A325 3/4",
@@ -382,18 +388,30 @@
     },
     {
       "month": "Noviembre 2026",
-      "total": 210171.31,
+      "total": 233141.47,
       "recesa": 18674.56,
-      "redelsa": 191496.75,
-      "units": 10964,
-      "daily": 7005.71,
+      "redelsa": 214466.91,
+      "units": 12476,
+      "daily": 7771.38,
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 103034.52,
+      "topValueTotal": 120290.54,
       "topUnitsProduct": "PERNO S/MUESTRA",
-      "topUnitsQty": 1980
+      "topUnitsQty": 2158
+    },
+    {
+      "month": "Diciembre 2026",
+      "total": 16047.78,
+      "recesa": 0.0,
+      "redelsa": 16047.78,
+      "units": 371,
+      "daily": 517.67,
+      "topValueProduct": "PERNO S/MUESTRA",
+      "topValueTotal": 9425.4,
+      "topUnitsProduct": "PERNO S/MUESTRA",
+      "topUnitsQty": 172
     }
   ],
   "bestMonth": "Octubre 2026",
   "bestTotal": 291323.56,
-  "periodLabel": "Mayo 2025 – Noviembre 2026"
+  "periodLabel": "Mayo 2025 – Diciembre 2026"
 }
