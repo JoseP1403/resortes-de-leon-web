@@ -63,7 +63,7 @@
     240691.75,
     291323.56,
     233141.47,
-    106943.27
+    134365.75
   ],
   "units": [
     8,
@@ -85,7 +85,7 @@
     20174,
     14346,
     12476,
-    25665
+    27843
   ],
   "recesa": [
     0.0,
@@ -129,20 +129,20 @@
     234862.35,
     289123.06,
     214466.91,
-    106943.27
+    134365.75
   ],
   "recesaTotal": 267572.64,
-  "redelsaTotal": 2462515.54,
+  "redelsaTotal": 2489938.02,
   "recesaUnits": 226589,
-  "redelsaUnits": 236740,
-  "grandTotal": 2730088.18,
-  "grandUnits": 463329,
+  "redelsaUnits": 238918,
+  "grandTotal": 2757510.66,
+  "grandUnits": 465507,
   "topCategory": "ROLDANA Y TORNILLERIA",
-  "topCategoryUnits": 431527,
+  "topCategoryUnits": 433159,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
-      "val": 1048233.04
+      "val": 1072925.84
     },
     {
       "name": "PLATINA SEGUN MUESTRA",
@@ -154,7 +154,7 @@
     },
     {
       "name": "TUERCA HEX. A325 3/4",
-      "val": 45129.18
+      "val": 45217.5
     },
     {
       "name": "TUERCA HEX. A325 1\"",
@@ -400,13 +400,13 @@
     },
     {
       "month": "Diciembre 2026",
-      "total": 106943.27,
+      "total": 134365.75,
       "recesa": 0.0,
-      "redelsa": 106943.27,
-      "units": 25665,
-      "daily": 3449.78,
+      "redelsa": 134365.75,
+      "units": 27843,
+      "daily": 4334.38,
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 50235.96,
+      "topValueTotal": 74928.76,
       "topUnitsProduct": "WASHA 1",
       "topUnitsQty": 14100
     }
