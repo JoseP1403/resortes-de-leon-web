@@ -63,7 +63,7 @@
     240691.75,
     291323.56,
     233141.47,
-    134365.75
+    154221.32
   ],
   "units": [
     8,
@@ -85,7 +85,7 @@
     20174,
     14346,
     12476,
-    27843
+    35894
   ],
   "recesa": [
     0.0,
@@ -129,24 +129,24 @@
     234862.35,
     289123.06,
     214466.91,
-    134365.75
+    154221.32
   ],
   "recesaTotal": 267572.64,
-  "redelsaTotal": 2489938.02,
+  "redelsaTotal": 2509793.59,
   "recesaUnits": 226589,
-  "redelsaUnits": 238918,
-  "grandTotal": 2757510.66,
-  "grandUnits": 465507,
+  "redelsaUnits": 246969,
+  "grandTotal": 2777366.23,
+  "grandUnits": 473558,
   "topCategory": "ROLDANA Y TORNILLERIA",
-  "topCategoryUnits": 433159,
+  "topCategoryUnits": 441089,
   "products": [
     {
       "name": "PERNO S/MUESTRA",
-      "val": 1072925.84
+      "val": 1079387.12
     },
     {
       "name": "PLATINA SEGUN MUESTRA",
-      "val": 80084.78
+      "val": 83984.78
     },
     {
       "name": "BARRA LISA F1554/GR55 25MM X 3.55 MTS",
@@ -154,7 +154,7 @@
     },
     {
       "name": "TUERCA HEX. A325 3/4",
-      "val": 45217.5
+      "val": 45570.78
     },
     {
       "name": "TUERCA HEX. A325 1\"",
@@ -162,7 +162,7 @@
     },
     {
       "name": "TUERCA HEX. A325 5/8",
-      "val": 43711.2
+      "val": 43725.2
     },
     {
       "name": "TORNILLO A325 5/8 X 2\"",
@@ -400,13 +400,13 @@
     },
     {
       "month": "Diciembre 2026",
-      "total": 134365.75,
+      "total": 154221.32,
       "recesa": 0.0,
-      "redelsa": 134365.75,
-      "units": 27843,
-      "daily": 4334.38,
+      "redelsa": 154221.32,
+      "units": 35894,
+      "daily": 4974.88,
       "topValueProduct": "PERNO S/MUESTRA",
-      "topValueTotal": 74928.76,
+      "topValueTotal": 81390.04,
       "topUnitsProduct": "WASHA 1",
       "topUnitsQty": 14100
     }
